@@ -25,8 +25,6 @@ Here are some ideas to get you started:
 
 - APIs REST e arquitetura baseada em microsserviços
 - Comunicação assíncrona com RabbitMQ e AmazonMQ
-[gameRanking](https://github.com/gameRanking/)
-
 - Persistência com MongoDB e PostgreSQL
 - Interfaces web responsivas com React e Angular
 - Projetos de análise e visualização de dados com Python
